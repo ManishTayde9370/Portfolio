@@ -13,7 +13,7 @@ const ProjectSection = () => {
       description: "A full-stack e-commerce platform built with the MERN stack to promote Indian heritage products, featuring real-time inventory tracking and secure payments with Razorpay. Improved user engagement by 35%.",
       image: project1,
       githubLink: "https://github.com/ManishTayde9370/Rivaayaat",
-      // liveLink: "", // Replace with actual live link
+      liveLink: "https://rivaayaat.netlify.app/", // Replace with actual live link
       technologies: ["Reactjs","Nodejs", "MongoDB", "Express.js","Razorpay","Cloudinary","Bootstrap"],
       category: "Full Stack"
     },
